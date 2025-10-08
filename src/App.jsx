@@ -16,14 +16,14 @@ const App = () => {
     const text = e.target.value;
     setInputText(text);
 
-    // Implement a basic spelling check and correction
+    
     const words = text.split(" ");
     const correctedWords = words.map((word) => {
       const correctedWord = customDictionary[word.toLowerCase()];
       return correctedWord || word;
     });
 
-    // Find the first corrected word
+   
     const firstCorrection = correctedWords.find(
       (word, index) => word !== words[index]
     );
